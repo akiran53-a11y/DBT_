@@ -1,0 +1,14 @@
+models:
+  - name: first_model
+    description: "Employee  information"
+    columns:
+       - name: empno
+       - name: ename
+       - name: sal
+sources:
+    - name: DBT_TRAINING
+      database: DBT_TRAINING
+      schema: DBT_TEST
+      tables:
+        - name: emp
+        - name: dept
